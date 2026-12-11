@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://newsengineai.com/sitemap.xml
+
+#DaumWebMasterTool:03235c367346108d88edbf05d1b84a9d209f191e6a0a98a0d078ad085859f2da:uEwY9d4V/BGPkzpGIDivrQ==
