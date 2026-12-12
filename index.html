@@ -861,7 +861,7 @@ html body .to-top.on{opacity:1;pointer-events:auto}
 <meta name="twitter:description" content="NewsEngine 뉴스엔진은 경제투데이 편집국 경험으로 인터넷 매체 운영, 보도자료 작성·송출, 기업 IR 커뮤니케이션을 설계하는 미디어·PR 스튜디오입니다.">
 <link rel="manifest" href="/manifest.webmanifest">
 <style id="gip-contrast-fix">html body #gs-price > label:nth-child(1) > span{color:#ba3333!important}html body label:nth-child(1) > span > strong{color:#ba3333!important}</style>
-<script src="https://baroapp.kr/shared/gip-shared.js?v=25" defer></script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=26" defer></script>
 <!--gip-brandgap--><style id="gip-brandgap">html body header.site-head{margin-top:28px!important}@media(max-width:600px){html body header.site-head{margin-top:40px!important}}</style><!--/gip-brandgap-->
 <style id="gip-gap-style">.gbw .mk{margin-bottom:40px!important}.gbw a{height:auto!important;min-height:280px!important;aspect-ratio:auto!important;overflow:visible!important}@media (max-width:540px){.gbw .mk{margin-bottom:38px!important}.gbw a{min-height:236px!important}}</style><!-- gip-seo --><meta name="keywords" content="보도자료,언론 홍보,기사 송출,PR,IR 자료"><meta name="robots" content="index,follow"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "뉴스엔진 — 언론 홍보·보도자료·IR 엔진", "description": "회사 소식을 기사로 만드는 보도자료 작성과 언론 홍보·IR.", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "국회일보사 GIP", "telephone": "02-783-3114"}}</script><!-- /gip-seo --></head>
 <body>
@@ -1659,7 +1659,7 @@ html body .h2-card p{margin:0;color:var(--muted);font-size:15px}
 html body .h2-merge-note{display:inline-block;background:var(--box-orange);border:1px solid var(--box-orange-line);border-radius:999px;padding:3px 12px;font-size:13px;margin-bottom:14px}
 html body .h2-zone{width:100%;border:0;border-radius:var(--u-radius);background:transparent;display:block;min-height:600px}
 
-html body{background:transparent}body&gt;*:not(main){display:none!important}main&gt;*{display:none!important}main&gt;section#storyboard,main&gt;section#growth,main&gt;section#series{display:block!important}html body main&gt;section{padding:28px 0!important;background:transparent!important}html body .u-wrap{padding-inline:0}&lt;/style&gt;&lt;script&gt;(function(){function s(){parent.postMessage({h2zone:location.hash||&quot;&quot;,h:document.documentElement.scrollHeight,id:window.name},&quot;*&quot;);}addEventListener(&quot;load&quot;,s);new ResizeObserver(s).observe(document.documentElement);setInterval(s,1500);})();&lt;/script&gt;&lt;/head&gt;
+html body{background:transparent}body&gt;*:not(main){display:none!important}main&gt;*{display:none!important}main&gt;section#storyboard,main&gt;section#growth,main&gt;section#series{display:block!important}html body main&gt;section{padding:28px 0!important;background:transparent!important}html body .u-wrap{padding-inline:0}&lt;/style&gt;&lt;script&gt;(function(){function s(){parent.postMessage({h2zone:location.hash||&quot;&quot;,h:document.body.scrollHeight,id:window.name},&quot;*&quot;);}addEventListener(&quot;load&quot;,s);new ResizeObserver(s).observe(document.documentElement);setInterval(s,1500);})();&lt;/script&gt;&lt;/head&gt;
 &lt;body&gt;
 &lt;a class=&quot;skip&quot; href=&quot;#main&quot;&gt;본문 바로가기&lt;/a&gt;
 &lt;nav class=&quot;gip-family&quot; data-corner=&quot;family&quot; aria-label=&quot;GIP 패밀리 사이트&quot;&gt;
@@ -2997,7 +2997,7 @@ btn&&btn.addEventListener("click",function(){
   });
 })();
 </script>
-<script>(function(){addEventListener("message",function(e){var d=e.data;if(!d||d.h2zone===undefined)return;var f=document.querySelector('iframe[name="'+d.id+'"]');if(f&&d.h>200)f.style.height=(d.h+8)+"px";});})();</script>
+<script>(function(){addEventListener("message",function(e){var d=e.data;if(!d||d.h2zone===undefined)return;var f=document.querySelector('iframe[name="'+d.id+'"]');if(f&&d.h>200){var nh=d.h+8;if(Math.abs((parseFloat(f.style.height)||0)-nh)>2)f.style.height=nh+"px";}});})();</script>
 <script>window.__AIC__={"name": "NewsEngine", "about": "매체 운영과 보도자료 송출, IR 자료까지 기사를 고르던 기준으로 맡습니다.", "chips": ["보도자료 송출 절차는?", "IR 자료 제작 문의", "매체 운영 대행"]};</script>
 <!-- GIP AI 상담 데스크 (H3 공통 모듈) -->
 <style id="gip-ai-consult">
