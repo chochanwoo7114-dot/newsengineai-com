@@ -2666,7 +2666,8 @@ html body{background:transparent}body&gt;*:not(main){display:none!important}main
         <div><label class="req" for="c-mail">이메일</label><input id="c-mail" type="email" required autocomplete="email"></div>
         <div><label for="c-type">상담 분야</label><select id="c-type"><option>인터넷 매체 운영</option><option>보도자료 PR</option><option>IR 자료</option><option>위기 커뮤니케이션</option></select></div>
         <div class="full"><label for="c-msg">내용</label><textarea id="c-msg" rows="4"></textarea></div>
-        <div class="full"><button type="submit">상담 신청하기</button></div>
+        <!--gip-fix-1213-consent--><label class="gip-consent" style="grid-column:1/-1;flex:1 1 100%;display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.55;margin:4px 0;text-align:left"><input type="checkbox" required style="margin-top:3px;width:18px;height:18px;flex:none"> <span>[필수] 문의 답변을 위해 입력하신 정보(이름·연락처·문의 내용)를 수집·이용하며, 상담 완료 후 1년 동안 보관한 뒤 파기합니다. <a href="https://www.gipax.kr/#privacy" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">개인정보처리방침</a>에 동의합니다.</span></label><!--/gip-fix-1213-consent-->
+<div class="full"><button type="submit">상담 신청하기</button></div>
         <p id="consult-out" aria-live="polite"></p>
       </form>
     </div>
