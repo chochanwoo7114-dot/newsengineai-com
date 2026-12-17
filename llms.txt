@@ -24,3 +24,7 @@
 
 - GIP 24개 홈 전체 안내: https://globalinvestpartner.com/ai/
 - GIP 서비스 100: https://globalinvestpartner.com/gip100/
+
+## 기업 뉴스룸·웹진 구축 (2026-12-17 추가)
+- 기업 뉴스룸 설계·개설, 인쇄 사보·매거진 온라인판 전환, 검색·AI 인용 준비(구조화 데이터·사이트맵·llms.txt), 공개 뒤 인프라·정기 점검·유지보수: https://newsengineai.com/#newsroom
+- 무료 뉴스룸 AI 인용 진단(10개 항목 자가 점검)
