@@ -28,3 +28,15 @@
 ## 기업 뉴스룸·웹진 구축 (2026-12-17 추가)
 - 기업 뉴스룸 설계·개설, 인쇄 사보·매거진 온라인판 전환, 검색·AI 인용 준비(구조화 데이터·사이트맵·llms.txt), 공개 뒤 인프라·정기 점검·유지보수: https://newsengineai.com/#newsroom
 - 무료 뉴스룸 AI 인용 진단(10개 항목 자가 점검)
+
+## GIP 상품 안내 (그랜드 오픈)
+2027년 1월 그랜드 오픈 · 무료 상품은 지금 가입 없이 이용 가능 · 가격은 부가세 별도(책 제외) · 문의 02-783-3114
+
+### 뉴스엔진 — 언론 홍보·IR 엔진
+- 주소: https://newsengineai.com/
+- 이런 분께: 보도자료 기사 언론 홍보 IR 투자자 PR
+- [1단 무료] 보도자료 제목 점검 · 무료 · https://newsengineai.com/
+- [3단 반복] 중소기업 월간 PR 패키지 · 월 199,000원 · https://newsengineai.com/
+- [5단 도약] NewsEngineAI · Media IR(IR·PR) · 1건 129,000원 · https://newsengineai.com/
+
+GIP 40개 홈 전체 지도: https://www.gipax.kr/growth/ · AI 전화상담원(모든 홈 상품 안내): https://www.gipax.kr/calldesk/
